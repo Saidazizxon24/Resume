@@ -19,13 +19,13 @@ const projects = [
     title: 'Local Hospital',
     description: 'With just a few clicks, you can schedule appointments, communicate directly with your doctor, and access important medical information. Whether you need a routine checkup or have a specific health concern, our platform simplifies the process, ensuring you get the care you need promptly and conveniently.',
     image: hospital,
-    link: 'https://your-portfolio.com',
+    link: 'https://tranquil-tanuki-506aa8.netlify.app/ ',
   },
   {
     title: 'Eco-City',
     description: 'In an eco-city, energy is often generated through renewable sources like solar, wind, and geothermal. Buildings are constructed with eco-friendly materials and are designed to be energy-efficient, utilizing natural light, green roofs, and rainwater harvesting systems.',
     image: 'https://skipper.org/cdn/shop/articles/eco_friendly_120cd6de-0473-47d2-bbf4-45f526c82391.png?v=1659684410',
-    link: 'https://your-ecommerce-app.com',
+    link: 'https://luxury-dango-fcc475.netlify.app/indexs ',
   },
   {
     title: 'Evos',
