@@ -31,7 +31,7 @@ const projects = [
     title: 'Evos',
     description: 'Over the course of 15 years, the company has grown from a small eatery at a bus stop into a modern, extensive network, which today includes more than 65 restaurants throughout Uzbekistan, its own fastest delivery service, a modern IT infrastructure and more than 3,000 employees.',
     image: 'https://resto.uz/data/resto/49/4810/evos-4642.jpg',
-    link: 'https://visionary-medovik-16d479.netlify.app/',
+    link: 'https://inquisitive-peony-e82ba0.netlify.app/',
   },
 ];
 
