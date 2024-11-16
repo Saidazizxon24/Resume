@@ -49,7 +49,7 @@ const Header = () => {
 
       {isMobileMenuOpen && (
         <div
-          className="absolute top-16 left-0 w-full bg-gray-800 text-white shadow-lg md:hidden z-50 min-h-28 overflow-y-auto"
+          className="absolute top-16 left-0 w-full bg-gray-800 text-white shadow-lg md:hidden z-50 min-h-28 overflow-y-auto bg-black/70"
         >
           <ul className="flex flex-col items-center gap-6 py-6 text-lg">
             <li className="hover:text-teal-400 transition duration-300 ease-in-out cursor-pointer">
