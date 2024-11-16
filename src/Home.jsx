@@ -92,7 +92,7 @@ const Home = () => {
   };
   return (
     <>
-      <div className="flex flex-col md:flex-row items-center justify-center m-5 space-y-6 md:space-x-6 md:space-y-0 ">
+      <div className="flex flex-col mt-20 md:flex-row items-center justify-center m-5 space-y-6 md:space-x-6 md:space-y-0">
         <div className="transform transition duration-500 hover:scale-105 hover:rotate-3 shadow-lg rounded-full overflow-hidden">
           <img src={myphoto} alt="myphoto" className="w-[250px] h-[250px] md:w-[400px] md:h-[400px] lg:w-[500px] lg:h-[500px] object-cover" />
         </div>
