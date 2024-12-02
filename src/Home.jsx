@@ -1,5 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
-import myphoto from './assets/myphoto.png'
+import myphoto from './assets/myphoto.jpg'
 import hospital from './assets/hospital.png'
 import { FaHtml5 } from "react-icons/fa";
 import { FaCss3Alt } from "react-icons/fa";
@@ -11,6 +11,9 @@ import { FaTwitter } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedinIn } from "react-icons/fa";
 import { FaYoutube } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa";
+import { FaFigma } from "react-icons/fa";
+import { FaGitAlt } from "react-icons/fa";
 import { useRef } from 'react';
 import emailjs from '@emailjs/browser';
 
@@ -170,7 +173,35 @@ const Home = () => {
             </h2>
             <p className='leading-6 text-lg'>React (also known as React.js or ReactJS) is a free and open-source front-end JavaScript library for building user interfaces based on components by Facebook Inc. It is maintained by Meta (formerly Facebook) and a community of individual developers and companies.</p>
           </div>
+        </div>
 
+        <div className='flex flex-col md:flex-row gap-10 items-center justify-center'>
+          <div className="w-full md:w-1/3 p-4">
+            <h2 className="font-semibold mb-4 text-xl">
+              <FaFigma className='text-3xl font-semibold hover:scale-125 text-red-800'/>
+            </h2>
+            <p className="leading-6 text-lg">
+              Figma is a web-based interface design tool that allows for real-time collaboration. It is perfect for creating UI/UX designs, wireframes, and prototypes efficiently.
+            </p>
+          </div>
+
+          <div className="w-full md:w-1/3 p-4">
+            <h2 className="font-semibold mb-4 text-xl">
+              <FaGitAlt className='text-3xl font-semibold hover:scale-125 text-[#E84D31]'/>
+            </h2>
+            <p className="leading-6 text-lg">
+              Git is a distributed version control system that tracks changes in source code. It allows multiple developers to collaborate and maintain the integrity of the project.
+            </p>
+          </div>
+
+          <div className="w-full md:w-1/3 p-4">
+            <h2 className="font-semibold mb-4 text-xl">
+              <FaGithub className='text-3xl font-semibold hover:scale-125'/>
+            </h2>
+            <p className="leading-6 text-lg">
+              GitHub is a platform for hosting and collaborating on Git repositories. It offers tools for version control, issue tracking, and continuous integration to streamline development workflows.
+            </p>
+          </div>
         </div>
       </div>
 
