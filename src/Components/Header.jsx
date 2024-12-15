@@ -8,12 +8,19 @@ const Header = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
 
+  const handleDownload = () => {
+    const link = document.createElement('a');
+    link.href = '/portfolio.zip'; // Replace with your actual ZIP file path in the public folder
+    link.download = 'ReactJS_Portfolio.zip'; // Name of the downloaded file
+    link.click();
+  };
+
   return (
     <header className="fixed top-0 left-0 w-full bg-gray-800 shadow-md z-50">
       <div className="flex items-center justify-between p-4">
         <div className="flex items-center space-x-4">
           <h1 className="text-3xl text-white font-bold tracking-wide transform transition duration-500 hover:scale-105">
-            Resume
+            My Portfolio
           </h1>
         </div>
 
@@ -35,8 +42,11 @@ const Header = () => {
         </nav>
 
         <div className="hidden md:block">
-          <button className="px-4 py-2 text-white font-semibold rounded-lg bg-gradient-to-r from-teal-400 to-blue-500 hover:from-pink-500 hover:to-orange-500 transform transition duration-500 ease-in-out hover:scale-105">
-            Download CV
+          <button
+            onClick={handleDownload}
+            className="px-4 py-2 text-white font-semibold rounded-lg bg-gradient-to-r from-teal-400 to-blue-500 hover:from-pink-500 hover:to-orange-500 transform transition duration-500 ease-in-out hover:scale-105"
+          >
+            Download Portfolio
           </button>
         </div>
 
@@ -65,8 +75,11 @@ const Header = () => {
               <a href="#contact">Contact</a>
             </li>
             <li>
-              <button className="px-4 py-2 text-white font-semibold rounded-lg bg-gradient-to-r from-teal-400 to-blue-500 hover:from-pink-500 hover:to-orange-500 transform transition duration-500 ease-in-out hover:scale-105">
-                Download CV
+              <button
+                onClick={handleDownload}
+                className="px-4 py-2 text-white font-semibold rounded-lg bg-gradient-to-r from-teal-400 to-blue-500 hover:from-pink-500 hover:to-orange-500 transform transition duration-500 ease-in-out hover:scale-105"
+              >
+                Download Portfolio
               </button>
             </li>
           </ul>
@@ -77,4 +90,3 @@ const Header = () => {
 };
 
 export default Header;
-

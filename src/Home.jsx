@@ -6,10 +6,10 @@ import { FaCss3Alt } from "react-icons/fa";
 import { FaJsSquare } from "react-icons/fa";
 import { GrReactjs } from "react-icons/gr";
 import { FaHeart, FaComment } from "react-icons/fa";
-import { FaFacebook } from "react-icons/fa";
-import { FaTwitter } from "react-icons/fa";
+// import { FaFacebook } from "react-icons/fa";
+// import { FaTwitter } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
-import { FaLinkedinIn } from "react-icons/fa";
+import { FaTelegram } from "react-icons/fa";
 import { FaYoutube } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 import { FaFigma } from "react-icons/fa";
@@ -109,97 +109,112 @@ const Home = () => {
         </div>
       </div>
 
-      <div className="flex flex-col md:flex-row justify-center items-center gap-10 p-5 mt-20" id="about">
-        <div className="w-full md:w-[60%] lg:w-[50%]">
-          <h2 className="text-2xl md:text-3xl font-semibold text-center md:text-left">This is Saidazizxon's Resume</h2>
-          <p className="my-4 md:my-8 text-center md:text-left">
-            I'm studying at Turin's Lyceum in the second course.My major is economics(math and english).I've learned proggraming(Frontend Development) in Coddy Camp IT Academy for about 1 year.
+      <div className="flex flex-col md:flex-row justify-center items-center gap-12 px-6 py-12" id="about">
+        <div className="w-full md:w-3/5 lg:w-1/2">
+          <h2 className="text-3xl font-bold text-center md:text-left text-gray-800">
+            This is Saidazizxon's Resume
+          </h2>
+          <p className="my-6 text-gray-600 text-center md:text-left leading-relaxed">
+            I'm studying at Turin's Lyceum in the second course. My major is economics (math and English).
+            I've learned programming (Frontend Development) at Coddy Camp IT Academy for about 1 year.
           </p>
-          <p className="text-center md:text-left">
-            Driven by a passion for coding and innovation, I am committed to honing my skills and becoming a highly skilled programmer who can create impactful solutions. My goal is to continually learn, grow, and contribute to meaningful projects that make a difference in the tech world.
+          <p className="text-gray-600 text-center md:text-left leading-relaxed">
+            Driven by a passion for coding and innovation, I am committed to honing my skills and becoming
+            a highly skilled programmer who can create impactful solutions. My goal is to continually learn,
+            grow, and contribute to meaningful projects that make a difference in the tech world.
           </p>
-          <div className="mt-8 md:mt-10">
-            <ul className="space-y-2">
+          <div className="mt-8">
+            <ul className="space-y-4">
               <li className="flex flex-col sm:flex-row">
-                <h3 className="font-semibold text-lg">Full Name:</h3>
-                <h3 className="sm:ml-2">Saidazizxon Saydinabiyev</h3>
+                <h3 className="font-medium text-gray-800">Full Name:</h3>
+                <h3 className="sm:ml-2 text-gray-600">Saidazizxon Saydinabiyev</h3>
               </li>
               <li className="flex flex-col sm:flex-row">
-                <h3 className="font-semibold text-lg">Date of Birth:</h3>
-                <h3 className="sm:ml-2">24 October 2007</h3>
+                <h3 className="font-medium text-gray-800">Date of Birth:</h3>
+                <h3 className="sm:ml-2 text-gray-600">24 October 2007</h3>
               </li>
               <li className="flex flex-col sm:flex-row">
-                <h3 className="font-semibold text-lg">Website:</h3>
-                <h3 className="sm:ml-2">company.co</h3>
+                <h3 className="font-medium text-gray-800">Website:</h3>
+                <h3 className="sm:ml-2 text-blue-500 hover:underline cursor-pointer">
+                  company.co
+                </h3>
               </li>
               <li className="flex flex-col sm:flex-row">
-                <h3 className="font-semibold text-lg">Email:</h3>
-                <h3 className="sm:ml-2">saidazizsaidnabiev209@gmail.com</h3>
+                <h3 className="font-medium text-gray-800">Email:</h3>
+                <h3 className="sm:ml-2 text-gray-600">saidazizsaidnabiev209@gmail.com</h3>
               </li>
             </ul>
           </div>
         </div>
-        <div className="w-full md:w-[40%] lg:w-[30%] h-auto mt-10 md:mt-0">
+
+        <div className="w-full md:w-2/5 lg:w-1/3">
           <img
-            className="rounded-xl w-full object-cover"
+            className="rounded-lg shadow-lg w-full object-cover"
             src="https://burst.shopifycdn.com/photos/software-developer-on-php-code.jpg?width=1000&format=pjpg&exif=0&iptc=0"
             alt="Software Developer"
           />
         </div>
       </div>
 
-      <div className='my-12'>
-        <h1 className='text-4xl font-bold text-center text-gray-800 mb-8'>What I know?</h1>
-        <div className='flex flex-col md:flex-row gap-10 items-center justify-center'>
 
-          <div className='w-full md:w-1/3 p-4'>
-            <h2 className='flex items-center mb-4 font-semibold text-xl'>
-              <FaHtml5 className='text-3xl font-semibold text-orange-600 hover:scale-125' />
-              <FaCss3Alt className='text-3xl font-semibold text-blue-600 hover:scale-125 ml-4' />
-            </h2>
-            <p className='leading-6 text-lg'>HTML is a markup language used to create static web pages and web applications. CSS is a style sheet language responsible for the presentation of documents written in a markup language. Consists of tags surrounding content.</p>
-          </div>
+      <div className="my-16">
+        <h1 className="text-5xl font-extrabold text-center text-gray-900 mb-12 bg-gradient-to-r from-teal-400 via-blue-500 to-purple-600 text-transparent bg-clip-text">
+          What I Know
+        </h1>
 
-          <div className='w-full md:w-1/3 p-4'>
-            <h2 className='font-semibold mb-4 text-xl'>
-              <FaJsSquare className='text-3xl font-semibold hover:scale-125 text-yellow-500' />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <FaHtml5 className="text-4xl text-orange-600 mr-3 hover:text-orange-500 transition-transform duration-300 transform hover:scale-125" />
+              <FaCss3Alt className="text-4xl text-blue-600 hover:text-blue-500 transition-transform duration-300 transform hover:scale-125" />
             </h2>
-            <p className='leading-6 text-lg'>JavaScript is a scripting language that enables you to create dynamically updating content, control multimedia, animate images, and pretty much everything else.</p>
-          </div>
-
-          <div className='w-full md:w-1/3 p-4'>
-            <h2 className='font-semibold mb-4 text-xl'>
-              <GrReactjs className='text-3xl font-semibold hover:scale-125 text-blue-500' />
-            </h2>
-            <p className='leading-6 text-lg'>React (also known as React.js or ReactJS) is a free and open-source front-end JavaScript library for building user interfaces based on components by Facebook Inc. It is maintained by Meta (formerly Facebook) and a community of individual developers and companies.</p>
-          </div>
-        </div>
-
-        <div className='flex flex-col md:flex-row gap-10 items-center justify-center'>
-          <div className="w-full md:w-1/3 p-4">
-            <h2 className="font-semibold mb-4 text-xl">
-              <FaFigma className='text-3xl font-semibold hover:scale-125 text-red-800'/>
-            </h2>
-            <p className="leading-6 text-lg">
-              Figma is a web-based interface design tool that allows for real-time collaboration. It is perfect for creating UI/UX designs, wireframes, and prototypes efficiently.
+            <p className="text-gray-600 leading-relaxed text-base">
+              HTML structures web content, while CSS styles and enhances the presentation of documents, allowing for visually appealing and functional designs.
             </p>
           </div>
 
-          <div className="w-full md:w-1/3 p-4">
-            <h2 className="font-semibold mb-4 text-xl">
-              <FaGitAlt className='text-3xl font-semibold hover:scale-125 text-[#E84D31]'/>
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <FaJsSquare className="text-4xl text-yellow-500 hover:text-yellow-400 transition-transform duration-300 transform hover:scale-125" />
             </h2>
-            <p className="leading-6 text-lg">
-              Git is a distributed version control system that tracks changes in source code. It allows multiple developers to collaborate and maintain the integrity of the project.
+            <p className="text-gray-600 leading-relaxed text-base">
+              JavaScript powers dynamic and interactive content on websites, from multimedia control to animations and advanced web functionalities.
             </p>
           </div>
 
-          <div className="w-full md:w-1/3 p-4">
-            <h2 className="font-semibold mb-4 text-xl">
-              <FaGithub className='text-3xl font-semibold hover:scale-125'/>
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <GrReactjs className="text-4xl text-blue-500 hover:text-blue-400 transition-transform duration-300 transform hover:scale-125" />
             </h2>
-            <p className="leading-6 text-lg">
-              GitHub is a platform for hosting and collaborating on Git repositories. It offers tools for version control, issue tracking, and continuous integration to streamline development workflows.
+            <p className="text-gray-600 leading-relaxed text-base">
+              React is a powerful JavaScript library for building component-based user interfaces, enabling fast and efficient development of scalable apps.
+            </p>
+          </div>
+
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <FaFigma className="text-4xl text-red-600 hover:text-red-500 transition-transform duration-300 transform hover:scale-125" />
+            </h2>
+            <p className="text-gray-600 leading-relaxed text-base">
+              Figma facilitates collaborative UI/UX design with tools for wireframes, prototypes, and real-time feedback, streamlining the design process.
+            </p>
+          </div>
+
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <FaGitAlt className="text-4xl text-[#E84D31] hover:text-red-400 transition-transform duration-300 transform hover:scale-125" />
+            </h2>
+            <p className="text-gray-600 leading-relaxed text-base">
+              Git manages and tracks changes in code projects, fostering collaboration and ensuring the integrity of development workflows.
+            </p>
+          </div>
+
+          <div className="bg-white shadow-lg rounded-lg p-6 transform transition-transform hover:scale-105">
+            <h2 className="flex items-center justify-center mb-4 text-2xl font-semibold text-gray-800">
+              <FaGithub className="text-4xl text-gray-800 hover:text-gray-600 transition-transform duration-300 transform hover:scale-125" />
+            </h2>
+            <p className="text-gray-600 leading-relaxed text-base">
+              GitHub enhances version control and collaboration by hosting repositories and offering tools for seamless software development.
             </p>
           </div>
         </div>
@@ -312,24 +327,37 @@ const Home = () => {
 
         <div className="text-center md:text-left w-full max-w-xs mx-auto">
           <h2 className="text-3xl md:text-[38px] my-6 font-semibold text-gray-800">Say Hello</h2>
-          <p className="text-gray-600 text-lg md:text-[18px] mb-1">010-020-0340</p>
-          <p className="text-black mb-4 hover:underline cursor-pointer">
-            <a className="text-lg md:text-[18px]" href="mailto:hello@domain.com">hello@domain.com</a>
+          <p className="text-gray-600 text-lg md:text-[18px] mb-1">+998 99 323-83-22</p>
+          <p className="text-black mb-4 cursor-pointer">
+            <a className="text-lg md:text-[18px]" href="#">saidazizsaidnabiev209@gmail.com</a>
           </p>
           <div className="flex justify-center md:justify-start gap-4 my-8">
-            <a href="#" className="text-gray-600 hover:text-gray-800">
+            {/* <a href="#" className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
               <FaFacebook className="text-xl md:text-[20px]" />
             </a>
-            <a href="#" className="text-gray-600 hover:text-gray-800">
+            <a href="#" className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
               <FaTwitter className="text-xl md:text-[20px]" />
-            </a>
-            <a href="#" className="text-gray-600 hover:text-gray-800">
+            </a> */}
+            <a
+              href="https://instagram.com/saidazizxon_24"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300"
+            >
               <FaInstagram className="text-xl md:text-[20px]" />
             </a>
-            <a href="#" className="text-gray-600 hover:text-gray-800">
-              <FaLinkedinIn className="text-xl md:text-[20px]" />
+            <a
+              href="https://t.me/saidazizxon_24"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
+              <FaTelegram className="text-xl md:text-[20px]" />
             </a>
-            <a href="#" className="text-gray-600 hover:text-gray-800">
+            <a
+              href="https://youtube.com/@saidazizsaidnabiev?si=Gp1_6PLv5ywMtiof"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
               <FaYoutube className="text-xl md:text-[20px]" />
             </a>
           </div>
