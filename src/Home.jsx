@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import myphoto from './assets/myphoto.jpg'
+import Certificate from './assets/Certificate.png'
 import hospital from './assets/hospital.png'
 import { FaHtml5 } from "react-icons/fa";
 import { FaCss3Alt } from "react-icons/fa";
@@ -325,48 +326,59 @@ const Home = () => {
           </form>
         </div>
 
-        <div className="text-center md:text-left w-full max-w-xs mx-auto">
-          <h2 className="text-3xl md:text-[38px] my-6 font-semibold text-gray-800">Say Hello</h2>
-          <p className="text-gray-600 text-lg md:text-[18px] mb-1">+998 99 323-83-22</p>
-          <p className="text-black mb-4 cursor-pointer">
-            <a className="text-lg md:text-[18px]" href="#">saidazizsaidnabiev209@gmail.com</a>
+        <div className="text-center md:text-left w-full max-w-md mx-auto p-6 bg-white rounded-lg shadow-md">
+          <h2 className="text-3xl md:text-4xl my-6 font-bold text-gray-800">Say Hello</h2>
+          <p className="text-gray-600 text-lg md:text-xl mb-2">
+            <span className="font-semibold">Phone:</span> +998 99 323-83-22
           </p>
-          <div className="flex justify-center md:justify-start gap-4 my-8">
-            {/* <a href="#" className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
-              <FaFacebook className="text-xl md:text-[20px]" />
+          <p className="text-black mb-6 cursor-pointer">
+            <a className="text-lg md:text-xl font-semibold underline hover:text-blue-600 transition duration-300" href="mailto:saidazizsaidnabiev209@gmail.com">
+              saidazizsaidnabiev209@gmail.com
             </a>
-            <a href="#" className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
-              <FaTwitter className="text-xl md:text-[20px]" />
-            </a> */}
+          </p>
+
+          <div className="flex justify-center md:justify-start gap-6 my-8">
             <a
               href="https://instagram.com/saidazizxon_24"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300"
+              className="text-gray-600 hover:text-pink-500 text-2xl transform hover:scale-110 transition duration-300"
             >
-              <FaInstagram className="text-xl md:text-[20px]" />
+              <FaInstagram className="text-3xl md:text-4xl" />
             </a>
             <a
               href="https://t.me/saidazizxon_24"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
-              <FaTelegram className="text-xl md:text-[20px]" />
+              className="text-gray-600 hover:text-blue-500 text-2xl transform hover:scale-110 transition duration-300"
+            >
+              <FaTelegram className="text-3xl md:text-4xl" />
             </a>
             <a
               href="https://youtube.com/@saidazizsaidnabiev?si=Gp1_6PLv5ywMtiof"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-gray-800 text-2xl transform hover:scale-110 transition duration-300">
-              <FaYoutube className="text-xl md:text-[20px]" />
+              className="text-gray-600 hover:text-red-500 text-2xl transform hover:scale-110 transition duration-300"
+            >
+              <FaYoutube className="text-3xl md:text-4xl" />
             </a>
           </div>
-          <p className="text-gray-500 text-base mt-12 mb-4 pt-4">
-            Copyright © 2024 Saidazizxon Resume Page
+
+          <p className="text-gray-500 text-base mt-12 mb-4 pt-4 border-t border-gray-200">
+            &copy; 2024 Saidazizxon Resume Page
           </p>
-          <p className="text-gray-500 text-base">
-            Design: <a href="#" className="hover:underline">Tooplate</a>
+
+          <p className="text-gray-600 text-lg md:text-xl font-medium mb-4">
+            Scan the QR code below to view my graduation certificate:
           </p>
+
+          <div className="flex justify-center">
+            <img
+              src={Certificate}
+              alt="QR Code for Graduation Certificate"
+              className="w-64 h-64 md:w-80 md:h-80 object-contain shadow-lg rounded-lg"
+            />
+          </div>
         </div>
       </section>
     </>
