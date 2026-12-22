@@ -1,8 +1,17 @@
-# React + Vite
+# Saidazizxon Saydinabiyev — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Single-page resume and portfolio built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+- Dark theme by default with a saved light/dark toggle
+- Sticky nav with smooth scrolling and active-section highlighting
+- Sections: Hero, About, Skills, Experience, Projects, Education, Contact
+- Contact form via EmailJS and copy-to-clipboard email
+- "Download Resume (PDF)" serves the one-page `public/resume.pdf`. After changing the content, run the site, press Ctrl+P, turn off "Headers and footers" and save the PDF over that file
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+All content lives in [`src/data/profile.js`](src/data/profile.js).
+
+```bash
+npm install
+npm run dev
+npm run build
+```
